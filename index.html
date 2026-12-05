@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Cozy Noodles &amp; Rice website concept</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept site for Cozy Noodles &amp; Rice, Thai noodles and rice at 3456 N. Sheffield Ave. in Wrigleyville. Concept by Jason Kemp. Not the business's live site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main" id="skip-link">Skip to content</a>
+
+<div class="concept-note" role="note" aria-label="Concept notice">
+  <div class="wrap concept-note__in">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+    <button type="button" class="linkbtn" id="about-open" aria-haspopup="dialog">About this concept</button>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="wordmark" href="#/" aria-label="Cozy Noodles and Rice, home">
+      <span class="wordmark__big">Cozy</span>
+      <span class="wordmark__small">Noodles &amp; Rice<br>Wrigleyville, since 2003</span>
+    </a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Pages</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#/menu" data-nav="menu">Menu</a>
+      <a href="#/groups" data-nav="groups">Groups and catering</a>
+      <a href="#/story" data-nav="story">Story</a>
+      <a href="#/visit" data-nav="visit">Visit</a>
+      <a class="btn btn--go site-nav__order" href="#/order" data-nav="order">Your order <span class="tray-count" data-tray-count hidden>0</span></a>
+    </nav>
+  </div>
+  <div class="mosaic" aria-hidden="true"></div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- ============ HOME ============ -->
+  <section data-route="home" aria-labelledby="h-home">
+    <div class="hero">
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <p class="eyebrow">3456 N. Sheffield Ave. in Wrigleyville</p>
+          <h1 id="h-home">Thai noodles and rice, down the street from Wrigley.</h1>
+          <p class="lede">Chef Tee has cooked here since 2003. Open every day for lunch and dinner. Bring your own bottle.</p>
+          <div class="btnrow">
+            <a class="btn btn--go" href="#/order">Start an order</a>
+            <a class="btn" href="#/menu">See the menu</a>
+          </div>
+          <p class="status" data-open-status>Open daily, 11 AM to 8:45 PM</p>
+        </div>
+        <div class="hero__shelves">
+          <figure class="shelf">
+            <img src="img/wall.webp" width="418" height="210" alt="Blue letters spelling Cozy, a red heart and You on a brick wall, under shelves packed with bobbleheads.">
+          </figure>
+          <figure class="shelf shelf--wide">
+            <img src="img/plate-noodles.webp" width="664" height="210" alt="Wide rice noodles with broccoli and chicken on a white plate, set on a mosaic tabletop.">
+          </figure>
+          <figure class="shelf shelf--wide">
+            <img src="img/plate-appetizer.webp" width="664" height="210" alt="Golden fried cakes with a dish of dipping sauce and cucumber, on a mosaic tabletop.">
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section">
+      <h2>How do you want it?</h2>
+      <div class="lanes">
+        <article class="lane">
+          <p class="lane__label">Pickup</p>
+          <h3>Build your order here. Grab it on Sheffield.</h3>
+          <p>Free baby egg rolls on pickup orders of $45 or more.</p>
+          <a class="btn btn--go" href="#/order" data-set-method="pickup">Start a pickup order</a>
+        </article>
+        <article class="lane">
+          <p class="lane__label">Delivery</p>
+          <h3>Division to Bryn Mawr, the lake to California.</h3>
+          <p>Weekday lunch delivery, 11 AM to 4 PM, also runs through Uber Eats, DoorDash and Grubhub.</p>
+          <a class="btn" href="#/order" data-set-method="delivery">Start a delivery order</a>
+        </article>
+        <article class="lane">
+          <p class="lane__label">Groups and catering</p>
+          <h3>Bringing the office or the whole section?</h3>
+          <p>Ask for a group table, or book meal boxes for a meeting.</p>
+          <a class="btn" href="#/groups">Plan a group meal</a>
+        </article>
+      </div>
+    </div>
+
+    <div class="wrap section">
+      <div class="section__head">
+        <h2>Most loved</h2>
+        <a class="more" href="#/menu">Full menu</a>
+      </div>
+      <figure class="shelf shelf--wide shelf--banner">
+        <img src="img/plate-special.webp" width="664" height="210" loading="lazy" alt="Wide rice noodles in red sauce with sesame seeds and a lime wedge, on a mosaic tabletop.">
+      </figure>
+      <ul class="items items--two" data-loved-list aria-label="Most loved dishes"></ul>
+    </div>
+
+    <div class="board-band">
+      <div class="wrap section">
+        <div class="board" aria-labelledby="h-board">
+          <div class="board__head">
+            <h2 id="h-board">Ballpark Favorites</h2>
+            <p>Cozy's game-day lineup. The names are Chef Tee's.</p>
+          </div>
+          <ul class="board__rows" data-board-teaser></ul>
+          <a class="btn btn--light" href="#/menu" data-jump="ballpark">See the full lineup</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap section story-teaser">
+      <div class="story-teaser__pics">
+        <figure class="shelf"><img src="img/plate-salad.webp" width="408" height="210" loading="lazy" alt="A tofu salad with lettuce, carrots and herbs on a blue plate."></figure>
+        <figure class="shelf"><img src="img/plate-curry.webp" width="408" height="210" loading="lazy" alt="Curry with fish, shrimp and carrots in a small steel pan."></figure>
+      </div>
+      <div class="prose">
+        <h2>Good food in a room full of toys</h2>
+        <p>Cozy opened in the summer of 2003 in a small brick building on Sheffield. Chef Tee designed the room himself: shelves of toys and bobbleheads, tile mosaic tabletops, and a menu that keeps growing.</p>
+        <p class="quote">"I have the answer, and it's the Noodles Panang from Cozy Noodle."<span>A customer note posted on cozychicago.com, on what their last meal would be</span></p>
+        <a class="btn" href="#/story">Read the story</a>
+      </div>
+    </div>
+
+    <div class="wrap section">
+      <h2>Find Cozy</h2>
+      <dl class="facts">
+        <div><dt>Hours</dt><dd>Open daily<br>11 AM to 8:45 PM</dd></div>
+        <div><dt>Address</dt><dd>3456 N. Sheffield Ave.<br>Chicago, IL 60657</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+17733270100">773.327.0100</a></dd></div>
+        <div><dt>Good to know</dt><dd>BYOB. Parking available.<br>Cards accepted.</dd></div>
+      </dl>
+      <div class="btnrow">
+        <a class="btn" href="#/visit">Hours, map and contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section data-route="menu" aria-labelledby="h-menu">
+    <div class="wrap pagehead">
+      <p class="eyebrow">Open daily, 11 AM to 8:45 PM</p>
+      <h1 id="h-menu">Menu</h1>
+      <p class="lede">Tap Add to build an order. Protein choices and add-ons are set at checkout.</p>
+      <p class="fineprint">Names and prices copied from Cozy's own ordering page on December 2, 2026.</p>
+      <div class="menu-search">
+        <label for="menu-search">Search the menu</label>
+        <input type="search" id="menu-search" placeholder="Try pad thai, curry or boba" autocomplete="off">
+      </div>
+    </div>
+    <div class="chips" id="menu-chips" role="group" aria-label="Menu sections"></div>
+    <div class="wrap">
+      <p class="empty" id="menu-empty" hidden>Nothing on the menu matches that search.</p>
+      <div id="menu-body"></div>
+    </div>
+  </section>
+
+  <!-- ============ ORDER ============ -->
+  <section data-route="order" aria-labelledby="h-order">
+    <div class="wrap pagehead">
+      <p class="eyebrow">Pickup or delivery</p>
+      <h1 id="h-order">Your order</h1>
+      <p class="lede">Pick your dishes, tell Cozy when, and send it.</p>
+    </div>
+    <div class="wrap order">
+      <div class="order__tray">
+        <h2>Tray</h2>
+        <p class="empty" id="tray-empty">Your tray is empty. <a href="#/menu">Add something from the menu.</a></p>
+        <ul class="tray" id="tray-list" aria-label="Items in your order"></ul>
+        <div class="tray-total" id="tray-total" hidden>
+          <p><span>Estimated subtotal</span> <strong id="tray-sum">$0.00</strong></p>
+          <p class="fineprint">Before tax, protein choices and add-ons.</p>
+          <p class="deal" id="tray-deal" hidden></p>
+        </div>
+        <a class="btn" href="#/menu">Add more dishes</a>
+      </div>
+
+      <form class="form order__form" id="order-form" novalidate>
+        <h2>Details</h2>
+        <fieldset class="seg">
+          <legend>How do you want it?</legend>
+          <label><input type="radio" name="method" id="order-method-pickup" value="Pickup" checked> <span>Pickup</span></label>
+          <label><input type="radio" name="method" id="order-method-delivery" value="Delivery"> <span>Delivery</span></label>
+        </fieldset>
+        <div class="field" id="order-address-field" hidden>
+          <label for="order-address">Delivery address</label>
+          <input type="text" id="order-address" name="address" autocomplete="street-address">
+          <p class="hint">Cozy's delivery map runs from Division to Bryn Mawr and from the lake to California Ave.</p>
+        </div>
+        <div class="field2">
+          <div class="field">
+            <label for="order-name">Name</label>
+            <input type="text" id="order-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="order-phone">Phone</label>
+            <input type="tel" id="order-phone" name="phone" autocomplete="tel" inputmode="tel" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="order-when">When</label>
+          <select id="order-when" name="when">
+            <option value="as soon as it is ready">As soon as it is ready</option>
+            <option value="11:30 AM">11:30 AM</option>
+            <option value="12:00 PM">12:00 PM</option>
+            <option value="12:30 PM">12:30 PM</option>
+            <option value="1:00 PM">1:00 PM</option>
+            <option value="5:30 PM">5:30 PM</option>
+            <option value="6:00 PM">6:00 PM</option>
+            <option value="6:30 PM">6:30 PM</option>
+            <option value="7:00 PM">7:00 PM</option>
+            <option value="7:30 PM">7:30 PM</option>
+            <option value="8:00 PM">8:00 PM</option>
+          </select>
+          <p class="hint">Sample times inside posted hours. This demo does not check live kitchen availability.</p>
+        </div>
+        <div class="field">
+          <label for="order-notes">Notes for the kitchen <span class="opt">(optional)</span></label>
+          <textarea id="order-notes" name="notes" rows="3" placeholder="Protein choices, spice level, allergies"></textarea>
+        </div>
+        <p class="form-error" id="order-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--go btn--block">Send order request (demo)</button>
+        <div class="wired">
+          <h3>What is wired and what is not</h3>
+          <ul>
+            <li>This tray works and saves your request to a demo inbox in this browser.</li>
+            <li>Nothing is sent to Cozy. Nothing is charged.</li>
+            <li>At launch, the same button hands the order to Cozy's existing ordering system, so the kitchen and payments keep working the way they do today.</li>
+          </ul>
+          <p>To place a real order now, use <a href="https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=59ca3a01-a8a1-46c1-a4e2-3cf44baad96d" target="_blank" rel="noopener">Cozy's ordering page</a> or call <a href="tel:+17733270100">773.327.0100</a>.</p>
+        </div>
+      </form>
+
+      <div class="done" id="order-done" hidden tabindex="-1">
+        <h2>Saved to the demo inbox</h2>
+        <p>On the live site, this is where Cozy confirms your order. In this concept nothing was sent to the restaurant and nothing was charged.</p>
+        <div class="btnrow">
+          <a class="btn btn--go" href="https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=59ca3a01-a8a1-46c1-a4e2-3cf44baad96d" target="_blank" rel="noopener">Order for real on Cozy's ordering page</a>
+          <a class="btn" href="#/admin">See it in the staff inbox</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GROUPS ============ -->
+  <section data-route="groups" aria-labelledby="h-groups">
+    <div class="wrap pagehead">
+      <p class="eyebrow">Group dining, takeout and catering</p>
+      <h1 id="h-groups">Groups and catering</h1>
+      <p class="lede">Birthday before the game, team dinner, lunch for the office. Cozy is BYOB, so bring what you like to drink.</p>
+    </div>
+    <div class="wrap twocol">
+      <form class="form" id="group-form" novalidate>
+        <h2>Ask for a group table</h2>
+        <div class="field2">
+          <div class="field">
+            <label for="group-name">Name</label>
+            <input type="text" id="group-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="group-phone">Phone</label>
+            <input type="tel" id="group-phone" name="phone" autocomplete="tel" inputmode="tel" required>
+          </div>
+        </div>
+        <div class="field3">
+          <div class="field">
+            <label for="group-date">Date</label>
+            <input type="date" id="group-date" name="date" required>
+          </div>
+          <div class="field">
+            <label for="group-time">Time</label>
+            <select id="group-time" name="time">
+              <option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option>
+              <option>5:00 PM</option><option>5:30 PM</option><option selected>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="group-size">People</label>
+            <input type="number" id="group-size" name="size" min="5" max="50" value="8" inputmode="numeric" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="group-notes">Anything Cozy should know <span class="opt">(optional)</span></label>
+          <textarea id="group-notes" name="notes" rows="3" placeholder="Occasion, allergies, game day timing"></textarea>
+        </div>
+        <p class="form-error" id="group-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--go btn--block">Send group request (demo)</button>
+        <p class="fineprint">Demo form. It saves to a demo inbox in this browser and does not reach the restaurant. To book today, call <a href="tel:+17733270100">773.327.0100</a>.</p>
+        <div class="done" id="group-done" hidden tabindex="-1">
+          <h3>Saved to the demo inbox</h3>
+          <p>On the live site, Cozy would call you back to confirm. Nothing was sent in this concept.</p>
+        </div>
+      </form>
+
+      <div class="prose">
+        <figure class="shelf"><img src="img/plate-entree.webp" width="664" height="210" loading="lazy" alt="Golden fried shrimp on lettuce in a dark bowl, on a blue and white mosaic tabletop."></figure>
+        <h2>Catering</h2>
+        <p>Meal boxes for office meetings and events. Large orders are booked through ezCater, the service Cozy already uses.</p>
+        <a class="btn" href="https://www.ezcater.com/catering/cozy-noodles-n-rice-3" target="_blank" rel="noopener">Book catering on ezCater</a>
+        <h2>Big takeout order?</h2>
+        <p>Build it on the menu and send it as one order, or call the restaurant and talk it through.</p>
+        <div class="btnrow">
+          <a class="btn" href="#/menu">Build a big order</a>
+          <a class="btn" href="tel:+17733270100">Call 773.327.0100</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section data-route="story" aria-labelledby="h-story">
+    <div class="wrap pagehead">
+      <p class="eyebrow">Since the summer of 2003</p>
+      <h1 id="h-story">The story</h1>
+    </div>
+    <div class="wrap twocol twocol--story">
+      <div class="prose">
+        <p class="lede">Cozy opened in the summer of 2003 in a small brick building on Sheffield, just south of Wrigley Field. Chef Tee designed the room and still runs the kitchen.</p>
+        <p>The room is the first thing people talk about. When the Chicago Tribune reviewed Cozy that first year, it counted hundreds of tin toys on the walls and tables set on vintage sewing machine legs. The Chicago Reader reported that Tee began collecting at 12, back in Thailand, and that every piece was nailed or glued down just in case.</p>
+        <p>The collection kept growing, and so did the menu. The Thai standards from 2003 are still here. So are the Ballpark Favorites, a lineup of noodle and rice dishes named for the neighbors up the street.</p>
+        <p>Cozy is still BYOB, still open every day, and still a short walk from the Addison Red Line stop.</p>
+        <div class="btnrow">
+          <a class="btn btn--go" href="#/menu">See the menu</a>
+          <a class="btn" href="#/visit">Plan a visit</a>
+        </div>
+        <figure class="shelf shelf--small"><img src="img/plate-ramen.webp" width="408" height="210" loading="lazy" alt="A bowl of ramen topped with sliced barbecue pork, greens and dumplings."></figure>
+      </div>
+      <div>
+        <figure class="shelf"><img src="img/wall.webp" width="418" height="210" loading="lazy" alt="Blue letters spelling Cozy, a red heart and You on a brick wall, under shelves packed with bobbleheads."></figure>
+        <h2 class="h3">Cozy, year by year</h2>
+        <ol class="timeline">
+          <li><span class="timeline__yr">2003</span><p>Cozy opens on Sheffield in the summer.</p></li>
+          <li><span class="timeline__yr">2019</span><p>Chef Tee starts making Unstoppable Candied Peanuts.</p></li>
+          <li><span class="timeline__yr">2024</span><p>Chef Tee trains for the Chicago Marathon and creates Marathon Fried Rice.</p></li>
+          <li><span class="timeline__yr">2025</span><p>Chef Tee leads the seventh-inning stretch at Wrigley Field on Asian American and Pacific Islander Heritage Night.</p></li>
+          <li><span class="timeline__yr">2026</span><p>First pitch at Wrigley Field on May 18. A Thai Select award. Twenty-three years on Sheffield.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section data-route="visit" aria-labelledby="h-visit">
+    <div class="wrap pagehead">
+      <p class="eyebrow" data-open-status>Open daily, 11 AM to 8:45 PM</p>
+      <h1 id="h-visit">Visit</h1>
+    </div>
+    <div class="wrap twocol">
+      <div class="prose">
+        <dl class="facts facts--stack">
+          <div><dt>Hours</dt><dd>Open daily for lunch and dinner<br>11 AM to 8:45 PM</dd></div>
+          <div><dt>Address</dt><dd>3456 N. Sheffield Ave.<br>Chicago, IL 60657</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+17733270100">773.327.0100</a></dd></div>
+          <div><dt>Email</dt><dd>u2us@cozychicago.com</dd></div>
+        </dl>
+        <div class="btnrow">
+          <a class="btn btn--go" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cozy+Noodles+%26+Rice%2C+3456+N+Sheffield+Ave%2C+Chicago%2C+IL+60657" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn" href="tel:+17733270100">Call</a>
+        </div>
+        <h2 class="h3">Good to know</h2>
+        <ul class="ticks">
+          <li>BYOB. Bring your own wine or beer.</li>
+          <li>Parking is available.</li>
+          <li>Credit cards accepted.</li>
+          <li>The Addison Red Line stop is a short walk north on Sheffield.</li>
+          <li>Group dining, takeout, delivery and catering.</li>
+        </ul>
+        <h2 class="h3">Delivery area</h2>
+        <p>North to Bryn Mawr Ave. South to Division. East to Lake Shore Drive. West to California Ave.</p>
+        <h2 class="h3">Follow and order from your phone</h2>
+        <ul class="linklist">
+          <li><a href="https://www.facebook.com/CozyChicago" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/chefteecozy/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://apps.apple.com/us/app/cozy-noodle-n-rice-chicago/id1497213552" target="_blank" rel="noopener">Cozy app for iPhone</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.foodbooking.cozynoodle" target="_blank" rel="noopener">Cozy app for Android</a></li>
+        </ul>
+      </div>
+
+      <form class="form" id="contact-form" novalidate>
+        <h2>Send Cozy a note</h2>
+        <div class="field">
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="contact-reach">Phone or email</label>
+          <input type="text" id="contact-reach" name="reach" required>
+        </div>
+        <div class="field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="4" required></textarea>
+        </div>
+        <p class="form-error" id="contact-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--go btn--block">Send note (demo)</button>
+        <p class="fineprint">Demo form. It saves to a demo inbox in this browser and does not reach the restaurant.</p>
+        <div class="done" id="contact-done" hidden tabindex="-1">
+          <h3>Saved to the demo inbox</h3>
+          <p>Nothing was sent in this concept. To reach Cozy today, call 773.327.0100.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ ADMIN (demo staff inbox, not linked in the nav) ============ -->
+  <section data-route="admin" aria-labelledby="h-admin">
+    <div class="wrap pagehead">
+      <p class="eyebrow">Demo only</p>
+      <h1 id="h-admin">Staff inbox</h1>
+      <p class="lede">Orders, group requests and notes sent from this concept land here.</p>
+      <p class="fineprint">This is a demo inbox. Entries live in this browser only, and there is no login. The real site would put this page behind a staff sign-in.</p>
+      <div class="btnrow">
+        <button type="button" class="btn" id="admin-sample">Add sample entries</button>
+        <button type="button" class="btn" id="admin-clear">Clear inbox</button>
+        <span class="confirm" id="admin-confirm" hidden>Clear everything? <button type="button" class="btn btn--go" id="admin-clear-yes">Yes, clear</button> <button type="button" class="btn" id="admin-clear-no">Keep</button></span>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="empty" id="admin-empty">No requests yet. Send one from the Order, Groups or Visit page, or add sample entries.</p>
+      <ul class="inbox" id="admin-list" aria-label="Requests"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="mosaic" aria-hidden="true"></div>
+  <div class="wrap site-footer__in">
+    <div>
+      <p class="wordmark wordmark--foot"><span class="wordmark__big">Cozy</span><span class="wordmark__small">Noodles &amp; Rice</span></p>
+      <p>3456 N. Sheffield Ave., Chicago, IL 60657<br>773.327.0100<br>Open daily, 11 AM to 8:45 PM</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#/menu">Menu</a>
+      <a href="#/order">Your order</a>
+      <a href="#/groups">Groups and catering</a>
+      <a href="#/story">Story</a>
+      <a href="#/visit">Visit</a>
+    </nav>
+    <p class="site-footer__note">Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="tel:+17733270100"><span class="actionbar__k">Call</span><span class="actionbar__v">773.327.0100</span></a>
+  <a class="actionbar__main" href="#/order"><span class="actionbar__k">Order</span><span class="actionbar__v" data-tray-label>Start a tray</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Cozy+Noodles+%26+Rice%2C+3456+N+Sheffield+Ave%2C+Chicago%2C+IL+60657" target="_blank" rel="noopener"><span class="actionbar__k">Directions</span><span class="actionbar__v">3456 N. Sheffield</span></a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============ ABOUT THIS CONCEPT ============ -->
+<dialog class="about" id="about" aria-labelledby="about-title">
+  <div class="about__head">
+    <h2 id="about-title">About this concept</h2>
+    <button type="button" class="btn" id="about-close">Close</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="About this concept">
+    <button type="button" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true">Today</button>
+    <button type="button" role="tab" id="tab-changed" aria-controls="panel-changed" aria-selected="false" tabindex="-1">What changed</button>
+    <button type="button" role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">Plan</button>
+    <button type="button" role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions</button>
+  </div>
+
+  <div class="about__panel" role="tabpanel" id="panel-today" aria-labelledby="tab-today" tabindex="0">
+    <p>The food, the room and Chef Tee's story are the strong part. This is what cozychicago.com looked like on December 2, 2026, and where it gets in their way.</p>
+    <div class="before">
+      <figure><img src="img/before-desktop.webp" width="960" height="600" loading="lazy" alt="Screenshot of the current cozychicago.com homepage on a desktop screen."><figcaption>Current site on a laptop</figcaption></figure>
+      <figure><img src="img/before-mobile.webp" width="390" height="844" loading="lazy" alt="Screenshot of the current cozychicago.com homepage on a phone, shown as a shrunk desktop page."><figcaption>Same page on a phone</figcaption></figure>
+    </div>
+    <ul>
+      <li><strong>Phones get the desktop page, shrunk.</strong> The page has no mobile layout, so a phone squeezes a 980 pixel page onto the screen. The Order Now button and the menu links are hard to tap without zooming.</li>
+      <li><strong>Hours, address and phone are pictures.</strong> So is the navigation. Google and screen readers cannot read them.</li>
+      <li><strong>Menu prices are behind the ordering page.</strong> Crab Rangoon shows $5.50 on the site and $9.15 at checkout. Chicken Satay shows $7.95 and $12.95.</li>
+      <li><strong>Ordering leaves the site.</strong> Order Now opens a separate page titled Online Ordering. A second, older order link on the homepage did not load for me.</li>
+      <li><strong>The secure address shows a browser warning.</strong> The https certificate belongs to the hosting company and expired in March 2026.</li>
+      <li><strong>Small things:</strong> Halloween artwork in the header in December, a 2025 footer, and two different delivery messages on the homepage.</li>
+    </ul>
+    <p><strong>The biggest leak:</strong> people deciding where to eat near the ballpark are usually on a phone, and the phone is where the current site is hardest to read and order from.</p>
+  </div>
+
+  <div class="about__panel" role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" tabindex="0" hidden>
+    <ul>
+      <li><strong>Built for a phone first.</strong> Call, Order and Directions stay at the bottom of the screen.</li>
+      <li><strong>The whole menu is on the site as text,</strong> with the prices from the ordering page. It is searchable, and Google can read it.</li>
+      <li><strong>Ordering starts on the site.</strong> Add dishes to a tray, choose pickup or delivery, send. Cozy's current ordering system stays behind it.</li>
+      <li><strong>One clear lane each</strong> for pickup, delivery, groups and catering.</li>
+      <li><strong>Hours, address and phone are real text,</strong> with an open or closed line that follows the posted hours.</li>
+      <li><strong>Ballpark Favorites get a scoreboard.</strong> The 2025 stretch and 2026 first pitch are on the story page instead of inside banners.</li>
+      <li><strong>A staff inbox</strong> collects group requests and notes. <a href="#/admin" id="about-admin">Open the demo inbox</a>.</li>
+    </ul>
+    <p class="fineprint">Photos are from cozychicago.com and stand in until Cozy supplies its own. The name is set in type. No logo file was copied.</p>
+  </div>
+
+  <div class="about__panel" role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
+    <ol>
+      <li><strong>Fifteen minutes with Chef Tee.</strong> Confirm the menu, prices, deals and how delivery should work.</li>
+      <li><strong>Photos.</strong> Swap in Cozy's own shots of the room, the toys, the food and the chef.</li>
+      <li><strong>Wire ordering.</strong> Connect the Order button to Cozy's existing ordering account so the kitchen sees orders the way it does now.</li>
+      <li><strong>Real forms and a staff login.</strong> Group requests and notes go to a private inbox.</li>
+      <li><strong>Move cozychicago.com over.</strong> New hosting with a working https certificate. Old menu links redirect.</li>
+      <li><strong>Launch, then a check-in after two weeks.</strong></li>
+    </ol>
+    <p class="proposal"><strong>Jason's proposal, open to adjust:</strong> build and launch in trade for a meal tab at Cozy, then a flat monthly fee for hosting, menu updates and seasonal banners. No percentage of orders.</p>
+  </div>
+
+  <div class="about__panel" role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
+    <ol>
+      <li>For delivery, should the site push direct ordering or the apps? The current homepage does both.</li>
+      <li>Are the pickup deals current: free baby egg rolls at $45, free chicken fried rice at $69? Is the LOVECOZY code still live? The code and the $69 deal are left off this concept until confirmed.</li>
+      <li>Two dishes show two prices on the ordering page: I Love You Noodles ($14.95 and $15.95) and Tonkatsu Dumpling Ramen ($15.95 and $16.25). Which is right?</li>
+      <li>How large a group can you seat, and how much notice do you want?</li>
+      <li>Who on staff should receive group requests and notes?</li>
+      <li>Can the site quote the customer notes and the 2003 press from the current site?</li>
+      <li>Some food photos carry a photographer's watermark. Do you have the originals, or should we reshoot?</li>
+      <li>Who holds the logins for the cozychicago.com domain and its hosting?</li>
+    </ol>
+  </div>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
